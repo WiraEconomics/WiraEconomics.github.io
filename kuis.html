@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>WiraEconomics — Kuis</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffffff'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='800' font-size='38' fill='%231f4e8c'%3EW%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Memanggil Fail Stylesheet CSS Utama -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ==================== NAVIGASI UTAMA ==================== -->
+    <nav>
+      <div class="nv">
+        <a class="lg" href="index.html"><i>W</i><span>WiraEconomics</span></a>
+        <div class="lk">
+          <a href="index.html">Beranda</a>
+          <a href="materi.html">Materi</a>
+          <a href="simulasi.html">Simulasi</a>
+          <a href="kuis.html" class="act">Kuis</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ==================== KONTEN KUIS ==================== -->
+    <!-- <section class="w" style="padding-top: 36px">
+      <h2>Kuis Interaktif</h2>
+      <p class="sub">8 soal. Jawab, lalu langsung lihat pembahasannya.</p> -->
+
+    <!-- Wadah Kuis Interaktif (Diisi Otomatis Lewat script.js) -->
+    <!-- <div class="card" id="qz"></div>
+    </section> -->
+    <section class="w" style="padding-top: 36px">
+      <h2>Kuis & Game Interaktif</h2>
+      <p class="sub">
+        Pilih tantangan atau permainan untuk menguji pemahamanmu.
+      </p>
+
+      <!-- Grid Thumbnail Kuis & Game -->
+      <div class="quiz-grid" id="quiz-menu">
+        <!-- Kartu Kuis Utama -->
+        <div class="quiz-card" id="start-quiz-1">
+          <div
+            class="quiz-thumb"
+            style="background-image: url(&quot;img/kuis 1.jpeg&quot;)"
+          >
+            <span class="quiz-badge">8 Soal</span>
+          </div>
+          <div class="quiz-info">
+            <b>Kuis Pasar & Harga</b>
+            <small
+              >Uji pemahaman konsep pasar, fungsi, dan keseimbangan
+              harga.</small
+            >
+            <div class="hs-badge" id="hs-quiz-1">Belum ada skor</div>
+          </div>
+        </div>
+
+        <!-- Kartu Kuis 2: Jenis & Struktur Pasar -->
+        <div class="quiz-card" id="start-quiz-2">
+          <div
+            class="quiz-thumb"
+            style="background-image: url(&quot;img/kuis 2.jpeg&quot;)"
+          >
+            <span class="quiz-badge">8 Soal</span>
+          </div>
+          <div class="quiz-info">
+            <b>Kuis Jenis & Struktur Pasar</b>
+            <small
+              >Uji pemahaman wujud, waktu, jangkauan, dan struktur persaingan
+              pasar.</small
+            >
+            <div class="hs-badge" id="hs-quiz-2">Belum ada skor</div>
+          </div>
+        </div>
+
+        <!-- Contoh Slot Game Berikutnya (Bisa diduplikasi nanti) -->
+        <div class="quiz-card" id="start-game-1">
+          <div
+            class="quiz-thumb"
+            style="background-image: url(&quot;img/kuis 3.jpeg&quot;)"
+          >
+            <span class="quiz-badge">Mini-Game · 10 Detik</span>
+          </div>
+          <div class="quiz-info">
+            <b>Tebak Surplus / Kekurangan</b>
+            <small
+              >Cepat-cepatan tentukan kondisi pasar dari angka permintaan &
+              penawaran!</small
+            >
+            <div class="hs-badge" id="hs-game-1">Belum ada skor</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wadah Kuis Interaktif (Awalnya disembunyikan) -->
+      <div id="quiz-wrapper" style="display: none">
+        <button class="btn o back-menu" style="margin-bottom: 14px">
+          ← Kembali ke Menu
+        </button>
+        <div class="card" id="qz"></div>
+      </div>
+
+      <!-- Wadah Mini-Game -->
+      <div id="game-wrapper" style="display: none">
+        <button class="btn o back-menu" style="margin-bottom: 14px">
+          ← Kembali ke Menu
+        </button>
+        <div class="card" id="gm"></div>
+      </div>
+      <!-- Tombol Reset Skor Terbaik -->
+      <div id="reset-wrap" style="text-align: right; margin-top: 12px">
+        <button
+          class="btn o"
+          id="reset-hs"
+          style="font-size: 13px; padding: 6px 14px"
+        >
+          ↺ Reset Skor Terbaik
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+      <div class="w">
+        <b>WiraEconomics</b> · Media Pembelajaran Ekonomi · Pasar dan
+        Terbentuknya Harga Pasar<br />
+        Disusun oleh <b>M. Manarul Azman</b> dan <b>Husien Fuad Al-Amri</b>
+      </div>
+    </footer>
+
+    <!-- Memanggil Script JS Interaktif -->
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>WiraEconomics — Materi</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ffffff'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial, sans-serif' font-weight='800' font-size='38' fill='%231f4e8c'%3EW%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Memanggil Fail Stylesheet CSS Utama -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ==================== NAVIGASI UTAMA ==================== -->
+    <nav>
+      <div class="nv">
+        <a class="lg" href="index.html"><i>W</i><span>WiraEconomics</span></a>
+        <div class="lk">
+          <a href="index.html">Beranda</a>
+          <a href="materi.html" class="act">Materi</a>
+          <a href="simulasi.html">Simulasi</a>
+          <a href="kuis.html">Kuis</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ==================== KONTEN MATERI UTAMA ==================== -->
+    <section class="w" style="padding-top: 36px">
+      <h2>Materi Utama</h2>
+      <p class="sub">Pilih topik di bawah ini.</p>
+      <div
+        class="ex"
+        style="
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          gap: 12px;
+          margin-bottom: 20px;
+        "
+      >
+        <div>
+          <b>Ingin materi yang lebih lengkap?</b><br />
+          Baca E-Modul <i>Pasar dan Terbentuknya Harga Pasar</i> untuk
+          penjelasan detail, grafik, contoh kasus, dan glosarium.
+        </div>
+        <!-- Pastikan file PDF ada di folder yang sama, misal: docs/modul-pasar.pdf -->
+        <a href="docs/modul-pasar.pdf" target="_blank" class="btn"
+          >Buka E-Modul PDF</a
+        >
+      </div>
+
+      <!-- Wadah Utama Kartu Materi -->
+      <!-- <div class="card"> -->
+      <!-- Tombol Tab Pilihan Materi (Diisi Otomatis Lewat script.js) -->
+      <div class="tabs" id="tabs"></div>
+
+      <!-- Content Tab 1: Pengertian Pasar -->
+      <div class="pane on">
+        <h3>1. Pengertian Pasar</h3>
+        <div class="pengertian-pasar">
+          <img src="img/pengertian.png" alt="Pengertian" />
+        </div>
+        <p>
+          Pasar adalah tempat atau sarana bertemunya penjual dan pembeli untuk
+          melakukan transaksi barang, jasa, atau faktor produksi. Pertemuan
+          tersebut dapat berlangsung secara langsung maupun tidak langsung
+          melalui media digital.
+        </p>
+        <p>
+          Pasar tidak selalu identik dengan tempat fisik seperti pasar
+          tradisional. Perkembangan teknologi telah memungkinkan transaksi
+          dilakukan melalui aplikasi, website, dan marketplace.
+        </p>
+        <h3>2. Ciri-Ciri Pasar</h3>
+        <p>a. Terdapat penjual dan pembeli.</p>
+        <p>b. Terdapat barang atau jasa yang diperjualbelikan.</p>
+        <p>c. Terjadi interaksi antara penjual dan pembeli.</p>
+        <p>d. Terdapat kesepakatan dalam transaksi.</p>
+        <p>e. Terbentuk harga atas barang atau jasa yang diperdagangkan.</p>
+        <h3>3. Jenis-Jenis Pasar</h3>
+        <div class="grid">
+          <div class="box">
+            <b>Pasar konkret</b>
+            <div class="jenis-pasar">
+              <img src="img/pasar konkret.png" alt="Jenis" />
+            </div>
+            Pasar konkret adalah pasar yang terjadi secara langsung di tempat
+            fisik, seperti pasar tradisional.
+          </div>
+          <div class="box">
+            <b>Pasar abstrak</b>
+            <div class="jenis-pasar">
+              <img src="img/pasar abstrak.png" alt="Jenis" />
+            </div>
+            Pasar abstrak adalah pasar yang tidak mengharuskan pertemuan
+            langsung, misalnya melalui marketplace atau belanja online.
+          </div>
+        </div>
+        <div class="ex">
+          <b>Contoh sehari-hari:</b> Bu Sari menjual cabai di pasar, Andi
+          membelinya untuk ibunya. Mereka sepakat di harga Rp30.000/kg, itulah
+          transaksi pasar.
+        </div>
+      </div>
+
+      <!-- Content Tab 2: Fungsi Pasar -->
+      <div class="pane">
+        <h3>Fungsi Pasar</h3>
+        <div class="grid">
+          <div class="box">
+            <b>1. Distribusi</b>Menyalurkan barang dari produsen ke konsumen.
+          </div>
+          <div class="box">
+            <b>2. Pembentukan harga</b>Tempat bertemunya permintaan dan
+            penawaran yang menentukan harga.
+          </div>
+          <div class="box">
+            <b>3. Promosi</b>Sarana produsen mengenalkan produk kepada pembeli.
+          </div>
+          <div class="box">
+            <b>4. Informasi</b>Pembeli dan penjual mengetahui harga, kualitas,
+            dan tren kebutuhan.
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Tab 3: Aktivitas Ekonomi -->
+      <div class="pane">
+        <h3>Aktivitas Ekonomi di Pasar</h3>
+        <p>
+          Aktivitas ekonomi adalah kegiatan manusia memenuhi kebutuhan, yang di
+          pasar terlihat dalam tiga bentuk:
+        </p>
+        <div class="grid">
+          <div class="box">
+            <b>Produksi</b>Petani menanam cabai, pengrajin membuat tas.
+          </div>
+          <div class="box">
+            <b>Distribusi</b>Pedagang besar mengirim cabai ke pasar dan
+            pengecer.
+          </div>
+          <div class="box">
+            <b>Konsumsi</b>Pembeli membeli cabai untuk kebutuhan dapur.
+          </div>
+        </div>
+        <div class="ex">
+          Alurnya: <b>Produsen → Distributor → Pedagang → Konsumen</b>. Setiap
+          pihak mendapat manfaat, sehingga ekonomi berputar.
+        </div>
+      </div>
+
+      <!-- Content Tab 4: Harga dan Harga Pasar -->
+      <div class="pane">
+        <h3>Harga dan Terbentuknya Harga Pasar</h3>
+        <p>
+          Harga adalah nilai suatu barang atau jasa yang dinyatakan dalam uang.
+          Harga pasar terbentuk saat
+          <b
+            >jumlah yang diminta pembeli sama dengan jumlah yang ditawarkan
+            penjual</b
+          >. Titik temu itu disebut <b>harga keseimbangan (ekuilibrium)</b>.
+        </p>
+        <div class="tw">
+          <table>
+            <tr>
+              <th>Harga (Rp/kg)</th>
+              <th>Diminta (kg)</th>
+              <th>Ditawarkan (kg)</th>
+              <th>Kondisi</th>
+            </tr>
+            <tr>
+              <td>50.000</td>
+              <td>20</td>
+              <td>100</td>
+              <td>Surplus 80</td>
+            </tr>
+            <tr>
+              <td>40.000</td>
+              <td>40</td>
+              <td>80</td>
+              <td>Surplus 40</td>
+            </tr>
+            <tr>
+              <td><b>30.000</b></td>
+              <td><b>60</b></td>
+              <td><b>60</b></td>
+              <td><b>Seimbang</b></td>
+            </tr>
+            <tr>
+              <td>20.000</td>
+              <td>80</td>
+              <td>40</td>
+              <td>Kekurangan 40</td>
+            </tr>
+            <tr>
+              <td>10.000</td>
+              <td>100</td>
+              <td>20</td>
+              <td>Kekurangan 80</td>
+            </tr>
+          </table>
+        </div>
+        <div class="grid">
+          <div class="box">
+            <b>Harga terlalu tinggi</b>Barang menumpuk (surplus), penjual
+            menurunkan harga.
+          </div>
+          <div class="box">
+            <b>Harga terlalu rendah</b>Barang cepat habis (kekurangan), harga
+            cenderung naik.
+          </div>
+          <div class="box">
+            <b>Titik keseimbangan</b>Tidak ada surplus maupun kekurangan, harga
+            stabil.
+          </div>
+        </div>
+        <div class="ex">
+          <b>Cara membaca grafik:</b> garis permintaan turun ke kanan (harga
+          naik, pembeli berkurang), garis penawaran naik ke kanan (harga naik,
+          penjual menambah barang). Perpotongan keduanya adalah harga
+          keseimbangan. Buktikan sendiri di
+          <a href="simulasi.html" style="color: var(--pri)">Simulasi Pasar</a>.
+        </div>
+      </div>
+      <!-- Wadah Video YouTube -->
+      <div class="card" style="margin: 20px 0">
+        <h3 style="margin-top: 0">Video Pembelajaran</h3>
+        <p class="sub" style="margin-bottom: 12px">
+          Tonton penjelasan singkat mengenai pasar dan terbentuknya harga pasar.
+        </p>
+        <div class="video-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/_t4UUG3ZZ_M"
+            title="Video Pembelajaran WiraEconomics"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+            "
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+      <div class="w">
+        <b>WiraEconomics</b> · Media Pembelajaran Ekonomi · Pasar dan
+        Terbentuknya Harga Pasar<br />
+        Disusun oleh <b>M. Manarul Azman</b> dan <b>Husien Fuad Al-Amri</b>
+      </div>
+    </footer>
+
+    <!-- Memanggil Script JS Interaktif -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
